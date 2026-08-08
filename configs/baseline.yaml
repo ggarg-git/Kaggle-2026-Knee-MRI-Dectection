@@ -1,0 +1,21 @@
+# Baseline experiment config.
+# Keep every training/inference-affecting knob HERE, not hardcoded in
+# src/ — this is what makes results reproducible and comparable across
+# Kaggle training notebook runs.
+
+experiment_name: baseline_vision_only
+
+# --- Data ---
+train_labels_path: /kaggle/input/<comp-slug>/train_labels.csv   # TODO: real path
+cache_dir: /kaggle/input/knee-mri-cache-v1                        # output of preprocess.py, pushed as a dataset
+img_size: 128
+use_text: false            # flip on once vision-only baseline is validated
+
+# --- Model / training ---
+batch_size: 4
+lr: 0.0001
+epochs: 10
+val_fold: 0                # which fold is held out, if using k-fold
+
+# --- Output ---
+checkpoint_path: /kaggle/working/model.pth

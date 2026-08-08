@@ -1,0 +1,50 @@
+# --- Data (never commit; data lives on Kaggle / local cache only) ---
+data/
+*.dcm
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.parquet
+sample_data/
+
+# --- Model artifacts ---
+*.pth
+*.pt
+*.ckpt
+*.onnx
+weights/
+checkpoints/
+
+# --- Kaggle credentials (NEVER commit this) ---
+kaggle.json
+.kaggle/
+
+# --- Python ---
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.egg-info/
+build/
+dist/
+
+# --- Experiment tracking / logs ---
+wandb/
+mlruns/
+logs/
+runs/
+
+# --- OS / editor ---
+.DS_Store
+.vscode/
+.idea/
+
+# --- Outputs ---
+submission.csv
+outputs/

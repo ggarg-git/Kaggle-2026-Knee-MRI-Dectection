@@ -1,0 +1,26 @@
+# Local (Mac) dev environment — CPU only, for code correctness not speed.
+# Kaggle notebooks have their own preinstalled versions of torch/etc;
+# do not assume this file is used there. Keep it light.
+
+numpy
+pandas
+pyyaml
+pydicom
+nibabel
+scikit-learn
+matplotlib
+pillow
+
+# Deep learning — CPU wheels fine locally, just for shape/logic testing
+torch
+torchvision
+
+# NLP for report text
+transformers
+
+# Kaggle API for push/pull scripts
+kaggle
+
+# Dev quality of life
+pytest
+jupyter
